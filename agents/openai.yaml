@@ -1,0 +1,4 @@
+interface:
+  display_name: "Structured Project Bootstrap"
+  short_description: "Clarify, document, architect, build, and verify projects"
+  default_prompt: "Use $structured-project-bootstrap to clarify a new software project, generate docs and agent constraints, confirm architecture, then implement and verify."
